@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagamento PIX</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      font-family: Arial, sans-serif;
+      color: white;
+      flex-direction: column;
+      text-align: center;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    button {
+      background-color: #FFD700;
+      color: black;
+      font-size: 20px;
+      font-weight: bold;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+    button:hover {
+      background-color: #FFC300;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <h1>Pagamento do Produto</h1>
+  <p>Valor: R$18,97</p>
+  <button onclick="window.location.href='https://pix.bcb.gov.br/qrcode/generate?chave=99985061230&valor=18.97&nome=Wilson%20José%20de%20Jesus%20Filho'">
+    Pagar via PIX
+  </button>
+</body>
+</html>
